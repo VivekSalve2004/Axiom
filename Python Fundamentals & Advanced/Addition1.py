@@ -1,0 +1,65 @@
+
+# Type-Casting
+
+print("Enter two numbers : ")
+
+n = int(input("Enter first number : "))
+
+m = int(input("Enter second number : "))
+
+print("Addition is : ",m+n)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
